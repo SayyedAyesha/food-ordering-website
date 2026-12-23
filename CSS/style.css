@@ -1,0 +1,260 @@
+/*CSS Resetr*/
+*{
+    margin: 0px;
+    padding: 0px;
+}
+html{
+    scroll-behavior: smooth;
+}
+/*CSS Variables*/
+:root{
+    --navbar-height:59px;
+
+}
+/*Navigation bar*/
+#navbar{
+    display: flex;
+    align-items: center;
+    position: sticky;
+    top: 0px;
+}
+
+/*Navigastion logo & img*/
+#logo{
+    margin: 10px 23px;
+
+}
+#logo img{
+    height: 56px;
+    margin: 3px 6px
+}
+
+/*Navigation bar list styling*/
+#navbar ul{
+    display: flex;
+}
+#navbar::before{
+    content: "";
+    background-color: black;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    height: 100%;
+    width: 100%;
+    z-index: -1;
+    opacity: 0.7;
+}
+#navbar ul li{
+    list-style: none;
+    font-size: 1.3rem;
+}
+#navbar ul li a{
+    color: white;
+    display: block;
+    border-radius: 20px;
+    padding: 18px 20px;
+    text-decoration: none;
+
+}
+#navbar ul li a:hover{
+    background-color: white;
+    color: black;
+
+}
+
+
+/*Home section*/
+#home{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 550px;
+    padding: 3px 200px;
+    flex-direction: column;
+}
+#home::before{
+    content: "";
+    background:url('../background/images.jpg') no-repeat center center/cover;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    height: 642px;
+    width: 100%;
+    z-index: -1;
+    opacity: 0.85;
+
+}
+#home h1{
+    color: white;
+    font-size: 35px;
+    font-style: italic;
+    font-family: 'Bree Serif', serif;
+    text-align: center;
+}
+#home p{
+    font-size: 1.3rem;
+    text-align: center;
+    color: white;
+}
+/*services section*/
+#services{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#services .box{
+    border: 2px solid brown;
+    padding: 20px;
+    margin: 10px;
+    width: 30%;
+    /* margin: 2px 55px;*/
+    border-radius: 20px;
+    background: #f2f2f2;
+    /*margin-bottom: 20px;
+    text-align: center;*/
+
+}
+#services .box img{
+    display: block;
+    height: 120px;
+    margin: 0 auto;
+}
+/*menu card*/
+#food{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+#food .card{
+    border: 2px solid brown;
+    border-radius:20px ;
+    box-shadow: 10px 10px gray;
+    background-color: rgb(192, 202, 198);
+    padding: 34px;
+    text-align: center;
+}
+#food .card img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+/*our chef*/
+#chef{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    background: burlywood;
+    border: 2px solid brown;
+}
+#chef .cafe{
+   /* border: 2px solid brown;*/
+    border-radius: 16px;
+    padding: 23px;
+    text-align: center;
+
+}
+#chef .cafe img{
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+/* Customer Reviews*/
+#reviews{
+    padding: 40px;
+    background: #f5f5f5;
+}
+.review-container{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    
+}
+.review-box{
+    border: 2px solid brown;
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    width: 300px;
+    text-align: center;
+}
+
+
+
+/*contact section*/
+#contact{
+    position: relative;
+
+}
+#contact::before{
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    opacity: 0.99;
+    background: url(../background/pexels-karola-g2-6363.jpg)no-repeat center center/cover;
+
+
+}
+#contact-box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 34px;
+}
+#contact-box input,
+#contact-box textarea{
+    width: 100%;
+    padding: 0.5rem;
+    border-radius: 9px;
+    font-size: 1.1rem;
+}
+#contact-box form{
+    width: 40%;
+
+}
+#contact-box label{
+    font-size: 1.3rem;
+    font-family: 'Bree Serif', serif;
+
+}
+footer{
+    background: black;
+    color: white;
+    padding: 9px 20px;
+
+}
+
+/*Utility class*/
+.h-primary{
+    font-size: 3.8rem;
+    padding: 12px;
+    font-family: 'Bree Serif', serif;
+
+}
+.h-secondary{
+    font-family: 'Bree Serif', serif;
+    font-size: 2.3rem;
+    padding: 12px;
+}
+
+.btn{
+    padding: 6px 20px;
+    border: 2px solid white;
+    background-color: #fb8b0a;
+    color: #333;
+    margin: 17px;
+    font-size: 1.5rem;
+    border-radius: 10px;
+    cursor: pointer;
+
+}
+.btn:hover{
+    color: black;
+    background-color: white;
+    padding: 16px;
+    cursor: pointer;
+}
+.center{
+    text-align: center;
+}
